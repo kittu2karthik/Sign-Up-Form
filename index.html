@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header></header>
+    <main class="main-container">
+      <h1>Signup</h1>
+      <form name="contact" method="POST" data-netlify="true" class="form">
+        <input
+          class="input-field"
+          type="text"
+          placeholder="Full Name"
+          name="fullname"
+          required
+        />
+        <input
+          class="input-field"
+          type="email"
+          placeholder="Email"
+          name="email"
+          required
+        />
+        <input
+          class="input-field"
+          type="password"
+          placeholder="Password"
+          name="password"
+          required
+        />
+        <input
+          class="input-field"
+          type="text"
+          placeholder="Confirm Password"
+          name="confirmpassword"
+          required
+        />
+        <input
+          class="input-field"
+          type="date"
+          placeholder="MM/DD/YYYY"
+          name="date"
+          required
+        />
+
+        <div class="radio-container">
+          <input
+            id="student"
+            type="radio"
+            name="work"
+            value="student"
+            required
+          />
+          <label for="student">Student</label>
+          <input
+            id="employee"
+            type="radio"
+            name="work"
+            value="employee"
+            required
+          />
+          <label for="employee">Employee</label>
+        </div>
+
+        <div class="checkbox-container">
+          <input type="checkbox" id="agree-terms" name="checkbox" required />
+          <label for="agree-terms"
+            >I agree to all the Terms and conditions</label
+          >
+        </div>
+        <button class="btn" type="submit">Signup</button>
+      </form>
+    </main>
+    <footer></footer>
+  </body>
+</html>
